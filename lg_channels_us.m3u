@@ -95,8 +95,6 @@ https://linear-896.frequency.stream/dist/lg-us/896/hls/master/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02507-giantpictures-tribeca-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ874" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/Horror-By-ALTER_white_logo_800x200.png" group-title="Entertainment",Horror by ALTER
 https://linear-874.frequency.stream/dist/lg-us/874/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="lionsgatenetwork_amg00353c94_us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LG-Logo-PNG-400x200px.png" group-title="Entertainment",Lionsgate Network
-https://amg00353-amg00353c94-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c94-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="electricnoweng_eleno_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/electric/ENOW_White_logo_800x200.png" group-title="Entertainment",Electric Now
 https://amg01705-amg01705c1-amgplt0023.playout.now3.amagi.tv/playlist/amg01705-amg01705c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="baywatchlgus_baywhlgus_US" tvg-logo="https://d2suk8s18omb4k.cloudfront.net/LG_Baywatch_Logo_800x200.png" group-title="Entertainment",Baywatch
@@ -315,6 +313,8 @@ https://wurlewscripps.global.transmit.live/hls/68f6af393617a3dcae3e8c17/v1/scrip
 https://amg00658-amg00658c11-lg-us-7531.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-deportesus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="pasionlatina_amg00658c99eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Novelas_y_Drama-400x200.png" group-title="Spanish Language",Novelas y Dramas
 https://amg00658-amg00658c99-lg-us-7506.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="narcodrama_amg00658c13eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Narco_Drama-white-logo_400x200.png" group-title="Spanish Language",Canela.TV Narco-Drama
+https://amg00658-amg00658c13-lg-us-7400.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-narcodramaltus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="hollywoodymasus_amg00658c105eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-hollywood-y-mas-800x200.png" group-title="Spanish Language",Canela.TV Hollywood y Mas
 https://amg00658-amg00658c105-lg-us-7334.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-hollywoodymasus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="clasicos_amg00658c9eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-clasicos-800x200.png" group-title="Spanish Language",Canela.TV Clasicos
