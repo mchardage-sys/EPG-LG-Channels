@@ -139,8 +139,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02333-pbsdistribution-antiquesroads
 https://amg00793-amg00793c35-lg-us-6412.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-dinospluto-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="estrellagames_estgm_US" tvg-logo="https://d3st1dzbcmlcd.cloudfront.net/EstrellaGames/Images/estrellagames_logo.png" group-title="Entertainment",Estrella Games
 https://amg00567-estrellamedia-amg00567c1-lg-us-809.playouts.now.amagi.tv/playlist/amg00567-estrellamediafast-estrellagames-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="us-cinedigm_entertainment_corp_germansoccerleague_1" tvg-logo="http://img.platform.wurl.dev/channel/2387/lg/870ac1/LG-Logo-PNG-100x100_v1.png" group-title="Sports",German Soccer Network
-https://wurlcineverse.global.transmit.live/hls/6aba96b79afc09639fc3a719/v1/cinedigm_entertainment_corp_germansoccerleague_1/lg_us/latest/main/hls/dfbtv.m3u8
 #EXTINF:-1 tvg-id="fantasylife_fanfl_US" tvg-logo="https://d7xr8zn8daz19.cloudfront.net/LGFLlogo400x200White.png" group-title="Sports",Matthew Berry’s Fantasy Life
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00497-lgelectronicsus-fantasylife-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ11-US" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/oneworld/channels/boot400x200.png" group-title="Sports",BOOT
@@ -159,6 +157,8 @@ https://linear-1006.frequency.stream/dist/lg-us/1006/hls/master/playlist.m3u8
 https://amg01444-tennischannel-amg01444c2-lg-us-959.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-tennischannelus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="pickleball_pkball_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/PickleBall/Pickle_ball_800X200.png" group-title="Sports",Pickleball TV
 https://amg01444-amg01444c3-lg-us-3412.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-pickleball-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="us-cinedigm_entertainment_corp_germansoccerleague_1" tvg-logo="http://img.platform.wurl.dev/channel/2387/lg/870ac1/LG-Logo-PNG-100x100_v1.png" group-title="Sports",German Soccer Network
+https://wurlcineverse.global.transmit.live/hls/6aba96b79afc09639fc3a719/v1/cinedigm_entertainment_corp_germansoccerleague_1/lg_us/latest/main/hls/dfbtv.m3u8
 #EXTINF:-1 tvg-id="sportsgridus_sgridus_US" tvg-logo="https://d21yoskxc561nh.cloudfront.net/SG-LIVE-BLACK-ON-ALPHA-OCT-800X200.png" group-title="Sports",SportsGrid
 https://sportsgrid-lg-us.amagi.tv/hls/amagi_hls_data_sportsgri-sportsgrid-lgus/CDN/master.m3u8
 #EXTINF:-1 tvg-id="usatv_usatv_US" tvg-logo="https://d2gqmql520my5n.cloudfront.net/USATV/TeamUSATVLogoWhite_800x200.png" group-title="Sports",Team USA TV
@@ -169,8 +169,6 @@ https://amg27125-amg27125c1-amgplt0023.playout.now3.amagi.tv/playlist/amg27125-a
 https://wurl120sports.global.transmit.live/hls/6863f426233e6604b8b45832/v1/stadium_gracenote/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="flosportschannel_amg02278c7_us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/flosports/FloSportsChannelLogoWhite400x200.png" group-title="Sports",FloSports Channel
 https://amg02278-amg02278c7-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg02278-amg02278c7-amgplt0023/playlist.m3u8
-#EXTINF:-1 tvg-id="us-amc_overtime_1" tvg-logo="http://img.platform.wurl.dev/channel/1192/lg/73477a/LG-Logo-PNG-100x100_v1.png" group-title="Sports",Overtime
-https://wurlrainbowmedia.global.transmit.live/hls/68c49d5a192b2a4e99da1da4/v1/amc_overtime_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="willowsports_wplus_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/willow_sports/willow_logo_horizontal_white_400x200.png" group-title="Sports",Willow Sports
 https://amg01269-willowtv-amg01269c1-lg-us-5202.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg01269-willowtvfast-willowplus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="flohockey247_amg02278c6_us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/flosports/FloHockey_hockey_transparent_400x200.png" group-title="Sports",FloHockey 24/7
@@ -315,8 +313,6 @@ https://wurlewscripps.global.transmit.live/hls/68f6af393617a3dcae3e8c17/v1/scrip
 https://amg00658-amg00658c11-lg-us-7531.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-deportesus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="pasionlatina_amg00658c99eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Novelas_y_Drama-400x200.png" group-title="Spanish Language",Novelas y Dramas
 https://amg00658-amg00658c99-lg-us-7506.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="narcodrama_amg00658c13eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Narco_Drama-white-logo_400x200.png" group-title="Spanish Language",Canela.TV Narco-Drama
-https://amg00658-amg00658c13-lg-us-7400.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-narcodramaltus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="hollywoodymasus_amg00658c105eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-hollywood-y-mas-800x200.png" group-title="Spanish Language",Canela.TV Hollywood y Mas
 https://amg00658-amg00658c105-lg-us-7334.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-hollywoodymasus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="clasicos_amg00658c9eng_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-clasicos-800x200.png" group-title="Spanish Language",Canela.TV Clasicos
