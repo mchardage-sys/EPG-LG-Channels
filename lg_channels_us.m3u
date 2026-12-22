@@ -69,7 +69,7 @@ https://wurlcineverse.global.transmit.live/hls/68cc54bdb014467887e8f3f8/v1/cined
 https://d6b383jzkrtyn.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="us-amc_allblk_gems_1" tvg-logo="http://img.platform.wurl.dev/channel/1180/lg/f13d7e/LG-Logo-PNG-100x100_v2.png" group-title="TV & Movies",AllBlk Gems
 https://wurlrainbowmedia.global.transmit.live/hls/68c49711192b2a4e99da1da0/v1/amc_allblk_gems_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="FREQ888" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/Alien-Nation_white_logo_800x200.png" group-title="TV & Movies",Alien Nation by DUST
+#EXTINF:-1 tvg-id="FREQ888" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/888-400x200.png" group-title="TV & Movies",Alien Nation by DUST
 https://linear-888.frequency.stream/dist/lg-us/888/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="us-scripps_ion_1" tvg-logo="http://img.platform.wurl.dev/channel/1116/lg/c1228b/LG-Logo-PNG-100x100_v1.png" group-title="Drama",ION
 https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8
@@ -93,7 +93,7 @@ https://amg00353-amg00353c17-lg-us-6063.playouts.now.amagi.tv/playlist/amg00353-
 https://linear-896.frequency.stream/dist/lg-us/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="tribeca_tribe_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/tribeca/Tribeca_Logo_800w200h.png" group-title="Entertainment",Tribeca
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02507-giantpictures-tribeca-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="FREQ874" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/Horror-By-ALTER_white_logo_800x200.png" group-title="Entertainment",Horror by ALTER
+#EXTINF:-1 tvg-id="FREQ874" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/874-400x200.png" group-title="Entertainment",Horror by ALTER
 https://linear-874.frequency.stream/dist/lg-us/874/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="lionsgatenetwork_amg00353c94_us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LG-Logo-PNG-400x200px.png" group-title="Entertainment",Lionsgate Network
 https://amg00353-amg00353c94-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c94-amgplt0023/playlist.m3u8
@@ -189,7 +189,7 @@ https://linear-893.frequency.stream/dist/lg-us/893/hls/master/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00451-dazn-daznringside-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="watchaew_amg16221c1_us" tvg-logo="https://preview-amagicloud-aew-automation-aew.cloudport.amagi.tv/Images/S3/WATCH-AEW-400x200.png" group-title="Sports",WatchAEW
 https://amg16221-amg16221c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg16221-amg16221c1-amgplt0023/playlist.m3u8
-#EXTINF:-1 tvg-id="FREQ253" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/swerve/channels/swerve-white-400x200.png" group-title="Sports",Swerve Combat
+#EXTINF:-1 tvg-id="FREQ253" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/swerve/channels/253-400x200.png" group-title="Sports",Swerve Combat
 https://linear-253.frequency.stream/dist/lg-us/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="formula1tv_frla1_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/C15studio/F1_Channel_800x200_white.png" group-title="Sports",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-formula1tv-lgus/playlist.m3u8
@@ -211,7 +211,7 @@ https://amg00353-amg00353c96-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playli
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-angermanagement-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="us-jukin_failarmy_1" tvg-logo="http://img.platform.wurl.dev/channel/1021/lg/6c6906/LG-Logo-PNG-100x100_v1.png" group-title="Comedy",FailArmy
 https://tmbijukin.global.transmit.live/hls/68d461e7f18d36c39be99d57/v1/jukin_failarmy_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="us-scripps_laffmore_1" tvg-logo="http://img.platform.wurl.dev/channel/1498/lg/d22c6a/LG-Logo-PNG-100x100_v1.png" group-title="Comedy",Laff More
+#EXTINF:-1 tvg-id="us-scripps_laffmore_1" tvg-logo="http://img.platform.wurl.dev/channel/1498/lg/d22c6a/LG-Logo-PNG-100x100_v2.png" group-title="Comedy",Laff More
 https://wurlewscripps.global.transmit.live/hls/68faa8c23714adc3f0f25388/v1/scripps_laffmore_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="us-gsn_cinevault_70s_1" tvg-logo="http://img.platform.wurl.dev/channel/830/lg/fb8c5c/LG-Logo-PNG-100x100_v1.png" group-title="Comedy",GET Comedy
 https://wurlgameshownetwork.global.transmit.live/hls/68d16b590531b397b61a778d/v1/gsn_cinevault_70s_1/lg_us/latest/main/hls/playlist.m3u8
