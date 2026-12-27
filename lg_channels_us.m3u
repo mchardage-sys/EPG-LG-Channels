@@ -15,8 +15,6 @@ https://wurlewscripps.global.transmit.live/hls/68faa73efbc5325e16c2ba0a/v1/scrip
 https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="cbcnewsinternational_amg00788c2_us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/CBC/LG/CBCNewsINT_Logo_Transparent_400x200.png" group-title="News",CBC News International
 https://amg00788-amg00788c2-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00788-amg00788c2-amgplt0023/playlist.m3u8
-#EXTINF:-1 tvg-id="france24gb_fra24gb_US" tvg-logo="https://d325q51bzx1jj.cloudfront.net/FRA24/400x200-f24-fast.png" group-title="News",France24
-https://amg00106-amg00106c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00106-amg00106c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="us-alticeusanewsinc_news12newyork_1" tvg-logo="http://img.platform.wurl.dev/channel/1721/lg/a3ad6c/LG-Logo-PNG-100x100_v2.png" group-title="News",News 12 New York
 https://wurlnews12ny.global.transmit.live/hls/68c48577268ca4398b084116/v1/alticeusanewsinc_news12newyork_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="foxweather_foxwt_US" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/fox-weather/FoxWeather_White_Logo_400x200.png" group-title="News",Fox Weather
